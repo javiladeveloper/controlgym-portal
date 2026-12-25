@@ -1364,7 +1364,9 @@ export default function PlataformaLanding() {
         </div>
 
         <div className="mx-auto mt-12 flex max-w-[1100px] flex-col items-center justify-between gap-3 pt-6 sm:flex-row" style={{ borderTop: C.border }}>
-          <div className="text-[11.5px] font-semibold" style={{ color: 'rgba(142,154,168,0.5)' }}>© 2026 FitCore. Todos los derechos reservados.</div>
+          <div className="text-[11.5px] font-semibold" style={{ color: 'rgba(142,154,168,0.5)' }}>© 2026 FitCore. Todos los derechos reservados. Un producto de{' '}
+            <a href="https://www.noraclabs.com/es" target="_blank" rel="noopener" className="underline transition-colors hover:text-white">Norac Labs</a>
+          </div>
           <div className="flex flex-wrap justify-center gap-x-5 gap-y-2 text-[12px] font-bold">
             <a href="/terminos" className="transition-colors hover:text-white" style={{ color: C.muted }}>Términos y condiciones</a>
             <a href="/privacidad" className="transition-colors hover:text-white" style={{ color: C.muted }}>Privacidad</a>
